@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <!-- Tailwind CSS for modern styling without a separate file -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+        <header class="mb-6 text-center">
+            <h1 class="text-2xl font-bold text-gray-800">Student Registration</h1>
+            <p class="text-gray-600">Please fill out the form below</p>
+        </header>
+
+        <form action="#" method="POST" class="space-y-4">
+            <!-- Name Field -->
+            <div>
+                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                <input type="text" id="name" name="name" required 
+                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+
+            <!-- Email Field -->
+            <div>
+                <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                <input type="email" id="email" name="email" required 
+                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+
+            <!-- Password Field -->
+            <div>
+                <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+                <input type="password" id="password" name="password" required 
+                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+
+            <!-- City Field -->
+            <div>
+                <label for="city" class="block text-sm font-medium text-gray-700">City</label>
+                <select id="city" name="city" required
+                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                    <option value="">Select a city</option>
+                    <option value="lahore">Lahore</option>
+                    <option value="islamabad">Islamabad</option>
+                    <option value="rawalpindi">Rawalpindi</option>
+                    <option value="karachi">Karachi</option>
+                </select>
+            </div>
+
+            <!-- Gender (Radio Buttons) -->
+            <fieldset>
+                <legend class="block text-sm font-medium text-gray-700 mb-2">Gender</legend>
+                <div class="flex gap-4">
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="gender" value="male" class="text-indigo-600 focus:ring-indigo-500">
+                        <span class="ml-2 text-sm text-gray-700">Male</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="gender" value="female" class="text-indigo-600 focus:ring-indigo-500">
+                        <span class="ml-2 text-sm text-gray-700">Female</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="radio" name="gender" value="other" class="text-indigo-600 focus:ring-indigo-500">
+                        <span class="ml-2 text-sm text-gray-700">Other</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <!-- Hobbies (Checkboxes) -->
+            <fieldset>
+                <legend class="block text-sm font-medium text-gray-700 mb-2">Hobbies</legend>
+                <div class="grid grid-cols-2 gap-2">
+                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="hobbies" value="reading" class="rounded text-indigo-600 focus:ring-indigo-500">
+                        <span class="ml-2 text-sm text-gray-700">Reading</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="hobbies" value="coding" class="rounded text-indigo-600 focus:ring-indigo-500">
+                        <span class="ml-2 text-sm text-gray-700">Coding</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="hobbies" value="gaming" class="rounded text-indigo-600 focus:ring-indigo-500">
+                        <span class="ml-2 text-sm text-gray-700">Gaming</span>
+                    </label>
+                    <label class="inline-flex items-center">
+                        <input type="checkbox" name="hobbies" value="music" class="rounded text-indigo-600 focus:ring-indigo-500">
+                        <span class="ml-2 text-sm text-gray-700">Music</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <!-- Submit Button -->
+            <div class="pt-4">
+                <button type="submit" 
+                    class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-colors">
+                    Register Student
+                </button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
